@@ -1,0 +1,19 @@
+
+> @workspace/ui@0.0.0 dev /Users/nth/Desktop/workspace/packages/ui
+> tsup src/main.tsx --format esm,cjs --watch --dts --external react
+
+[34mCLI[39m Building entry: src/main.tsx
+[34mCLI[39m Using tsconfig: tsconfig.json
+[34mCLI[39m tsup v8.5.0
+[34mCLI[39m Running in watch mode
+[34mCLI[39m Target: es2022
+[34mESM[39m Build start
+[34mCJS[39m Build start
+[32mESM[39m [1mdist/main.mjs [22m[32m310.00 B[39m
+[32mESM[39m ⚡️ Build success in 27ms
+[32mCJS[39m [1mdist/main.js [22m[32m1.91 KB[39m
+[32mCJS[39m ⚡️ Build success in 28ms
+[34mCLI[39m Watching for changes in "."
+[34mCLI[39m Ignoring changes in "**/{.git,node_modules}/**" | "dist"
+DTS Build start
+DTS ⚡️ Build success in 785ms

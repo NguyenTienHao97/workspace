@@ -1,0 +1,8 @@
+
+> @workspace/ui@0.0.0 dev:components /Users/nth/Desktop/NTH/trading/workspace/packages/ui
+> tsc --watch
+
+[2J[3J[H[[90m4:12:33 AM[0m] Starting compilation in watch mode...
+
+[[90m4:12:35 AM[0m] Found 0 errors. Watching for file changes.
+

@@ -1,0 +1,8 @@
+
+
+> @workspace/ui@0.0.0 build:styles /Users/nth/Desktop/NTH/trading/workspace/packages/ui
+> tailwindcss -i ./src/styles.css -o ./dist/index.css
+
+[3m[1m[34m≈[39m[22m[23m tailwindcss [34mv4.1.13[39m
+
+Done in [32m37ms[39m
